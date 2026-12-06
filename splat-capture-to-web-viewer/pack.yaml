@@ -17,10 +17,10 @@ routes:
     needs: {env: [], tools: [ffmpeg, uv, brush]}
     description: "pycolmap SfM + Brush on Metal (Mac), view with code/splat_viewer.html"
     note: "tier: self-hosted; cost: free (local Mac); Brush 7k steps took 247 s (roomscan-splat-mvp.md)"
-  - id: homelab
+  - id: own-cpu
     cost: local
     needs: {env: [], tools: [ffmpeg, pycolmap]}
-    description: "SfM on a homelab CPU box, train where a GPU is available"
+    description: "SfM on our own CPU box, train where a GPU is available"
     note: "tier: self-hosted; cost: free (own hardware)"
   - id: vast-4090
     cost: paid

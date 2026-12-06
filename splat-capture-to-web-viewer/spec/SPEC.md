@@ -11,7 +11,7 @@ A splat of a real place or object that loads in a browser on desktop and phone.
 1. Capture: one continuous, slow, overlapping walk/orbit; locked exposure; no zoom. Drone + ground passes if the place is big.
 2. Frames: `bash code/extract_frames.sh input.mp4 frames 3` (3 fps, skips near-duplicates by scene score).
 3. Poses: `bash code/sfm.sh frames work` (pycolmap in a uv venv; sequential matching for video, exhaustive only for small unordered photo sets).
-4. Train: on a Mac use Brush (Metal) ~7k steps for a preview; for quality use gsplat/3DGS 30k steps on a rented 4090 (see 3d-blender-animation/gpu-render-homelab-vast).
+4. Train: on a Mac use Brush (Metal) ~7k steps for a preview; for quality use gsplat/3DGS 30k steps on a rented 4090 (see the 3d-blender-animation GPU render pack).
 5. Export .ply (or compress to .spz) and view: `code/splat_viewer.html?src=scene.ply` through any static server.
 6. Check: `python3 code/check_splat_viewer.py [scene.ply]` (synthetic fixture when no file given).
 
