@@ -1,0 +1,41 @@
+name: splat-capture-to-web-viewer
+version: 1.0.0
+category: video-media
+summary: "Video to Gaussian splat to web page: extract sharp frames, solve camera poses (pycolmap/GLOMAP), train (Brush on Metal or gsplat/3DGS on a GPU), export .ply/.spz and show it with a Spark + three.js viewer checked headless."
+needs:
+  env: [VAST_API_KEY]
+  tools: [ffmpeg, python3, uv, pycolmap or COLMAP/GLOMAP, Brush or gsplat, playwright-python, network (jsdelivr CDN)]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own spec and code."
+status: tested
+proven: true
+public_candidate: true
+routes:
+  - id: mac-brush
+    cost: local
+    needs: {env: [], tools: [ffmpeg, uv, brush]}
+    description: "pycolmap SfM + Brush on Metal (Mac), view with code/splat_viewer.html"
+    note: "tier: self-hosted; cost: free (local Mac); Brush 7k steps took 247 s (roomscan-splat-mvp.md)"
+  - id: homelab
+    cost: local
+    needs: {env: [], tools: [ffmpeg, pycolmap]}
+    description: "SfM on a homelab CPU box, train where a GPU is available"
+    note: "tier: self-hosted; cost: free (own hardware)"
+  - id: vast-4090
+    cost: paid
+    needs: {env: [VAST_API_KEY], tools: [ssh]}
+    description: "gsplat/3DGS 30k steps on a rented 4090, destroy after"
+    note: "tier: paid-api; cost: StreetGS 30k iters 55 min about USD 0.70 (tesla-reality-view-open-splat.md)"
+level: L0
+outcome_id: "splat-capture-to-web-viewer"
+outcome: "Video to Gaussian splat to web page: extract sharp frames, solve camera poses (pycolmap/GLOMAP), train (Brush on Metal or gsplat/3DGS on a GPU), export .ply/.spz and show it with a Spark + three.js viewer checked headless."
+inputs: "see spec/SPEC.md Steps"
+tools: "ffmpeg, python3, uv, pycolmap or COLMAP/GLOMAP, Brush or gsplat, playwright-python, network (jsdelivr CDN)"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: mac-brush
+authored_by: agent:content

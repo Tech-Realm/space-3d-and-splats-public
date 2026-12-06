@@ -1,0 +1,60 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 7.05
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:10:32",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "vast-4090",
+        "run": "r_d0d2137b94",
+        "secs": 6.2
+      },
+      {
+        "at": "2026-12-04T18:07:45",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "vast-4090",
+        "run": "r_65bc6f95c5",
+        "secs": 10.09
+      },
+      {
+        "at": "2026-12-04T18:07:51",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "vast-4090",
+        "run": "r_5c543dfbc9",
+        "secs": 6.16
+      },
+      {
+        "at": "2026-12-04T18:07:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "vast-4090",
+        "run": "r_4c78b79919",
+        "secs": 5.76
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 4,
+      "total": 4
+    },
+    "route": "vast-4090",
+    "run": "r_4c78b79919",
+    "secs": 5.76,
+    "total": 3
+  }
+}

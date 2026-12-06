@@ -1,0 +1,9 @@
+id: 3d-and-splats-public
+title: "3D & Gaussian splats (public packs)"
+category: video-media
+category_title: "Video & media"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the 3d-and-splats space: 1 complete public packs."
+license: MIT
+env: [VAST_API_KEY]
